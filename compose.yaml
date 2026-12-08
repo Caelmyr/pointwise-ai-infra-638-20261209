@@ -1,0 +1,4 @@
+services:
+  rebase-slate:
+    build: .
+    network_mode: none

@@ -1,0 +1,8 @@
+{"op": "start", "label": "slate", "width": 2, "limit_q": 1048576, "rows": [["r", [1, 0]]]}
+{"op": "offer", "ticket": "folded", "worker": "folded", "blocks": [[1, [[0, 2]]]]}
+{"op": "take", "ticket": "folded", "worker": "folded"}
+{"op": "end"}
+{"op": "start", "label": "slate", "width": 2, "limit_q": 1048576, "rows": [["r", [1, 0]]]}
+{"op": "offer", "ticket": "parts", "worker": "parts", "blocks": [[1, [[0, 1]]], [1, [[0, 1]]]]}
+{"op": "take", "ticket": "parts", "worker": "parts"}
+{"op": "end"}

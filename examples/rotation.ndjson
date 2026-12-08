@@ -1,0 +1,10 @@
+{"op": "start", "label": "slate", "width": 2, "limit_q": 1048576, "rows": [["r", [0, 0]], ["s", [0, 0]]]}
+{"op": "offer", "ticket": "pin", "worker": "pin", "blocks": [[0, [[0, 2], [1, 0]]]]}
+{"op": "take", "ticket": "pin", "worker": "pin"}
+{"op": "offer", "ticket": "a", "worker": "a", "blocks": [[0, [[0, -2], [1, 1]]]]}
+{"op": "offer", "ticket": "b", "worker": "b", "blocks": [[0, [[0, -2], [1, -1]]]]}
+{"op": "refresh", "rows": [["r", [1, 0]], ["s", [0, 1]]]}
+{"op": "predict"}
+{"op": "take", "ticket": "a", "worker": "a"}
+{"op": "take", "ticket": "b", "worker": "b"}
+{"op": "end"}
