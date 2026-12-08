@@ -2,11 +2,16 @@ from .fragments import Q_SHIFT
 
 
 def vector(width, blocks):
+    # A term's weight is its signed mantissa in units of 2**-shift.  The
+    # receipt q units are 2**-Q_SHIFT, so the exact q-domain contribution is
+    # mantissa * 2**(Q_SHIFT - shift).  Every term is summed as an exact
+    # integer, which makes the result independent of how a worker split the
+    # update into blocks/terms and of their order.
     weights = [0] * width
     for shift, updates in blocks:
+        scale = 1 << (Q_SHIFT - shift)
         for col, value in updates:
-            rounded = abs(value) >> shift
-            weights[col] += (-rounded if value < 0 else rounded) << Q_SHIFT
+            weights[col] += value * scale
     return tuple(weights)
 
 
